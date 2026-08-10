@@ -19,7 +19,10 @@ const path = require('path');
       await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
     });
     await page.waitForTimeout(1200);
-    await page.screenshot({ path: path.join(dir, 'seo', `apercu-${name}.png`), fullPage: true });
+    await page.screenshot({
+      path: require('path').resolve(__dirname, '..', 'docs', 'captures', `apercu-${name}.png`),
+      fullPage: true
+    });
 
     const audit = await page.evaluate(() => {
       const h1 = [...document.querySelectorAll('h1')].map(e => e.textContent.trim());

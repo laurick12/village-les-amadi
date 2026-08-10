@@ -7,9 +7,11 @@ import os, sys
 from PIL import Image
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-IMG = os.path.dirname(os.path.abspath(__file__))
-if os.path.basename(IMG) != "images":
-    IMG = os.path.abspath(os.path.join(IMG, "..", "images"))
+IMG = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "images"))
+SRC = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets-sources"))
+
+
+SRC = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets-sources"))
 
 
 def recadrer(im, ratio, biais=0.5):
@@ -34,9 +36,9 @@ def exporter(im, nom, largeur, ratio, biais=0.5, q=82):
     print(f"  {nom}: {out.width}x{out.height}  webp {ko:.0f} Ko")
 
 
-ceremonie = Image.open(os.path.join(IMG, "src-ceremonie.png"))
-piscine = Image.open(os.path.join(IMG, "src-piscine-paillotes.png"))
-chapiteau = Image.open(os.path.join(IMG, "src-chapiteau.jpeg"))
+ceremonie = Image.open(os.path.join(SRC, "src-ceremonie.png"))
+piscine = Image.open(os.path.join(SRC, "src-piscine-paillotes.png"))
+chapiteau = Image.open(os.path.join(SRC, "src-chapiteau.jpeg"))
 
 print("Photos du site :")
 # Héros : cadrage haut pour garder l'arche fleurie et les lustres
@@ -49,7 +51,7 @@ exporter(piscine, "jardins-village", 1200, 16 / 9, biais=0.45)
 exporter(chapiteau, "chapiteau-mariage", 950, 4 / 3)
 
 # ---- Logo ----------------------------------------------------------------
-logo = Image.open(os.path.join(IMG, "logo-village-les-amadi.png")).convert("RGBA")
+logo = Image.open(os.path.join(SRC, "logo-village-les-amadi.png")).convert("RGBA")
 bbox = logo.split()[3].getbbox()
 if bbox:
     logo = logo.crop(bbox)

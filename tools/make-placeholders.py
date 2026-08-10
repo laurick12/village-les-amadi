@@ -5,9 +5,7 @@ Remplacer chaque fichier par une vraie photo en conservant le nom.
 import os, sys
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-OUT = os.path.dirname(os.path.abspath(__file__))
-if os.path.basename(OUT) != "images":
-    OUT = os.path.abspath(os.path.join(OUT, "..", "images"))
+OUT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "images"))
 
 # Couleurs échantillonnées dans le logo officiel
 VERT, VERT_F, OR, BORDEAUX = "#2F7D32", "#1F5E28", "#B88921", "#65102C"

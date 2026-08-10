@@ -20,3 +20,6 @@ Desktop.ini
 # Sorties temporaires de vérification
 tools/out/
 *.log
+
+# Captures generees par les scripts de verification
+docs/captures/apercu-*.png
