@@ -1,0 +1,22 @@
+# Dépendances
+node_modules/
+package-lock.json
+package.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Système
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Sorties temporaires de vérification
+tools/out/
+*.log

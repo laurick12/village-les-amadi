@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1F5E28"/>
+      <stop offset="100%" stop-color="#2F7D32"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <g stroke="#E4CE93" stroke-opacity="0.3" fill="none" stroke-width="1.5">
+    <rect x="48" y="48" width="1104" height="704"/>
+    <rect x="60" y="60" width="1080" height="680" stroke-opacity="0.15"/>
+  </g>
+  <g fill="#E4CE93" fill-opacity="0.16">
+    <circle cx="600" cy="300" r="96"/>
+  </g>
+  <g stroke="#E4CE93" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <path d="M540 300 L580 340 L660 260"/>
+  </g>
+  <text x="600" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#FFFFFF">Table d’honneur</text>
+  <text x="600" y="516" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="21" letter-spacing="7" fill="#E4CE93">CÉRÉMONIE</text>
+  <text x="600" y="712" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.5">PHOTO A REMPLACER</text>
+</svg>

@@ -1,0 +1,10 @@
+# ⚠️ Remplacer le domaine par le domaine réel avant mise en ligne.
+User-agent: *
+Allow: /
+
+# Ne jamais bloquer les ressources nécessaires au rendu (CSS, JS, images).
+Allow: /styles.css
+Allow: /script.js
+Allow: /images/
+
+Sitemap: https://www.villagelesamadi.cd/sitemap.xml
