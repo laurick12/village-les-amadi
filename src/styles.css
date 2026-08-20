@@ -473,22 +473,56 @@ ul, ol { margin: 0; padding: 0; }
 }
 
 /* ----------------------------------------------------------------- FAQ -- */
-/* Réponses toujours visibles : meilleur pour la lecture et pour l'indexation. */
-.faq { display: grid; gap: 0 3rem; max-width: none; }
-.faq__item { padding: 1.5rem 0; border-bottom: 1px solid var(--sable-2); }
-.faq__item h3 {
+/* Replié par défaut : la page reste respirable. Les réponses complètes
+   restent dans le JSON-LD pour le référencement. */
+.faq { display: grid; gap: .5rem 2.5rem; max-width: none; }
+.faq__item {
+  background: var(--blanc);
+  border: 1px solid var(--sable-2);
+  transition: border-color var(--transition);
+}
+.faq__item[open] { border-color: var(--or-clair); }
+.faq__item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding: 1.05rem 1.2rem;
   font-family: var(--titre);
-  font-size: 1.28rem; font-weight: 600;
+  font-size: 1.18rem; font-weight: 600;
   color: var(--vert-nuit);
-  margin-bottom: .5rem;
-  display: flex; gap: .7rem; align-items: baseline;
+  cursor: pointer; list-style: none;
 }
-.faq__item h3::before {
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after {
   content: ""; flex: none;
-  width: 6px; height: 6px; margin-top: .55em;
-  background: var(--or); transform: rotate(45deg);
+  width: 9px; height: 9px;
+  border-right: 2px solid var(--or); border-bottom: 2px solid var(--or);
+  transform: rotate(45deg) translateY(-3px);
+  transition: transform var(--transition);
 }
-.faq__item p { font-size: .96rem; color: var(--encre-douce); margin: 0; padding-left: 1.4rem; }
+.faq__item[open] summary::after { transform: rotate(-135deg) translateY(-2px); }
+.faq__item summary:hover { color: var(--bordeaux); }
+.faq__reponse { padding: 0 1.2rem 1.15rem; }
+.faq__reponse p { font-size: .95rem; color: var(--encre-douce); margin: 0; }
+
+/* Dépliant « voir plus » dans les cartes de services */
+.service__plus { margin-top: .9rem; }
+.service__plus summary {
+  display: inline-flex; align-items: center; gap: .45rem;
+  font-size: .82rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase;
+  color: var(--vert-fonce);
+  cursor: pointer; list-style: none;
+}
+.service__plus summary::-webkit-details-marker { display: none; }
+.service__plus summary::after {
+  content: ""; flex: none;
+  width: 7px; height: 7px;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform var(--transition);
+}
+.service__plus[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+.service__plus summary:hover { color: var(--bordeaux); }
+.service__liste--suite { margin-top: .8rem; padding-top: 0; border-top: 0; }
 
 /* --------------------------------------------------------- Réservation -- */
 .reservation { background: var(--vert-nuit); color: rgba(255,255,255,.86); }
