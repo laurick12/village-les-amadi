@@ -105,6 +105,25 @@ ul, ol { margin: 0; padding: 0; }
 .section--centre .section__intro p { margin-inline: auto; }
 .section--centre .filet { margin-inline: auto; }
 
+/* Bandeau photographique de section : respire entre l'intro et la grille */
+.bandeau-section {
+  margin: 0 0 clamp(2rem, 4.5vw, 3.25rem);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px -28px rgba(20, 40, 26, .55);
+}
+.bandeau-section picture { display: block; }
+.bandeau-section img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+}
+@media (max-width: 640px) {
+  .bandeau-section img { aspect-ratio: 16 / 9; }
+}
+
 /* Surtitre orné, façon faire-part */
 .surtitre {
   display: flex;
