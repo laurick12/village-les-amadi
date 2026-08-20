@@ -80,7 +80,7 @@ git push -u origin main
    - **Output location** : *(laisser vide)*
 4. Valider avec **Review + create**.
 
-Azure ajoute automatiquement le secret `AZURE_STATIC_WEB_APPS_API_TOKEN` au dépôt.
+Azure ajoute automatiquement le secret `AZURE_STATIC_WEB_APPS_API_TOKEN_WITTY_HILL_0E00EF303` au dépôt.
 Le workflow présent dans `.github/workflows/azure-static-web-apps.yml` utilise
 exactement ce nom.
 
