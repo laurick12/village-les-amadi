@@ -66,7 +66,7 @@ node tools/verify-interactions.js  # menu, formulaire, révélations, cibles tac
    - App location : `src`
    - Api location : *(vide)*
    - Output location : *(vide)*
-4. Azure crée automatiquement le secret `AZURE_STATIC_WEB_APPS_API_TOKEN` dans le dépôt.
+4. Azure crée automatiquement le secret `AZURE_STATIC_WEB_APPS_API_TOKEN_WITTY_HILL_0E00EF303` dans le dépôt.
    Le workflow fourni dans `.github/workflows/` s'appuie sur ce nom de secret.
 5. Chaque `push` sur `main` déploie en production. Chaque pull request obtient un
    environnement de préversion, supprimé à la fermeture.
